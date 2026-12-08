@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e4c5ae19-957b-447b-970a-6da3568a325f" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/BMSTU-project-2026-backend.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app_dependencies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_arrows.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_columns.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_comments.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_elements.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_projects.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_publications.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_rights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_schemes.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_sessions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_tables.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_users.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/crud/crud_users_projects.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/arrow.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/column.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/comment.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/element.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/project.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/publication.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/rights.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/scheme.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/table.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/user.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db/models/user_project.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db_connection.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/enums.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/redis/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/redis/session.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/auth.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/pages.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/profile.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/routers/projects.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3KjU7UAPsFUiYy0jNXnTczHXwpu" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.uvicorn.exe.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Shell Script.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Lenovo/OneDrive/Desktop/BMSTU-project-2026-backend&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Lenovo\OneDrive\Desktop\BMSTU-project-2026-backend" />
+      <recent name="C:\Users\Lenovo\OneDrive\Desktop\BMSTU-project-2026-backend\db" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="uvicorn.exe" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="BMSTU-project-2026-backend" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.12 (BMSTU-project-2026-backend)" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\Lenovo\OneDrive\Desktop\BMSTU-project-2026-backend" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/.venv/Scripts/uvicorn.exe" />
+      <option name="PARAMETERS" value="main:app --reload" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-deb605915726-JavaScript-PY-243.22562.220" />
+        <option value="bundled-python-sdk-0fc6c617c4bd-9a18a617cbe4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e4c5ae19-957b-447b-970a-6da3568a325f" name="Changes" comment="" />
+      <created>1792070304181</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792070304181</updated>
+      <workItem from="1792070305237" duration="1551000" />
+      <workItem from="1792322998180" duration="3460000" />
+      <workItem from="1792408720499" duration="2624000" />
+      <workItem from="1792412287366" duration="5854000" />
+      <workItem from="1793019650458" duration="3083000" />
+      <workItem from="1794921615289" duration="1358000" />
+      <workItem from="1794994177523" duration="1449000" />
+      <workItem from="1795259213320" duration="865000" />
+      <workItem from="1795441496437" duration="2195000" />
+      <workItem from="1795791316167" duration="5009000" />
+      <workItem from="1796023182503" duration="107000" />
+      <workItem from="1796036532890" duration="9627000" />
+      <workItem from="1796461965535" duration="2208000" />
+      <workItem from="1796464721429" duration="82000" />
+      <workItem from="1796465035622" duration="899000" />
+      <workItem from="1796649018894" duration="154000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/BMSTU_project_2026_backend$main.coverage" NAME="main Coverage Results" MODIFIED="1792324507675" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/BMSTU_project_2026_backend$uvicorn_exe.coverage" NAME="uvicorn.exe Coverage Results" MODIFIED="1796463128039" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="C:\Users\Lenovo\OneDrive\Desktop\BMSTU-project-2026-backend" />
+  </component>
+</project>
